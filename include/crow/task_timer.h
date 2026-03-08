@@ -126,13 +126,12 @@ namespace crow
 
                 for (const auto& task : tasks_)
                 {
-                    if (task.second.first < current_time)
-                    {
+        
                         (task.second.second)();
                         finished_tasks.push_back(task.first);
                         CROW_LOG_DEBUG << "task_timer called: " << this <<
                                           ' ' << task.first;
-                    }
+        
                 }
 
                 for (const auto& task : finished_tasks)
