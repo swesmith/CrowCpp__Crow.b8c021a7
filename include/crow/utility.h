@@ -729,8 +729,7 @@ namespace crow
                     if ((i >= len) || (source[i] < '1') || (source[i] > '9')) return;
                     ++i;
                 }
-                if ((i >= len) || (source[i] == '.') || (source[i] == ':') || (source[i] == '/') || (source[i] == '\\'))
-                {
+                if ((i >= len) || (source[i] == '.') || (source[i] == ':') || (source[i] == '/') || (source[i] == '\\')) {} else {
                     source.erase(ofs + 1, (i - ofs) - 1);
                     source[ofs] = replacement_;
                 }
