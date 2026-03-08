@@ -1415,8 +1415,7 @@ namespace crow // NOTE: Already documented in "crow/app.h"
                 if (rule && !rule->is_added())
                 {
                     auto upgraded = rule->upgrade();
-                    if (upgraded)
-                        rule = std::move(upgraded);
+            
                     rule->validate();
                     internal_add_rule_object(rule->rule(), rule.get());
                 }
