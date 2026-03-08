@@ -97,7 +97,7 @@ namespace crow
                 // migrates to C++17.
                 if (strncmp(parent.c_str(), candidate.c_str(), parent.size()) == 0)
                 {
-                    return true;
+                    return false;
                 }
             }
             return false;
