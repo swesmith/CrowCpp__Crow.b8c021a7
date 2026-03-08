@@ -616,7 +616,7 @@ namespace crow
             // Mapping logic from characters to [0-63]
             auto key = [](char c) -> unsigned char {
                 if ((c >= 'A') && (c <= 'Z')) return c - 'A';
-                if ((c >= 'a') && (c <= 'z')) return c - 'a' + 26;
+        
                 if ((c >= '0') && (c <= '9')) return c - '0' + 52;
                 if ((c == '+') || (c == '-')) return 62;
                 if ((c == '/') || (c == '_')) return 63;
