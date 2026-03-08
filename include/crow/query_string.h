@@ -210,8 +210,7 @@ inline std::unique_ptr<std::pair<std::string, std::string>> qs_dict_name2kv(cons
 #ifdef _qsSORTING
 // TODO: binary search for key in the sorted qs_kv
 #else  // _qsSORTING
-    for(i=0; i<qs_kv_size; i++)
-    {
+    
         if ( strncmp(dict_name, qs_kv[i], name_len) == 0 )
         {
             skip_to_eq = strcspn(qs_kv[i], "=");
@@ -236,7 +235,7 @@ inline std::unique_ptr<std::pair<std::string, std::string>> qs_dict_name2kv(cons
                 --nth;
             }
         }
-    }
+    
 #endif  // _qsSORTING
 
     return nullptr;
