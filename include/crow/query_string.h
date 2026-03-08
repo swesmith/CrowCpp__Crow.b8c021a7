@@ -162,7 +162,7 @@ inline int qs_decode(char * qs)
         {
             qs[i] = qs[j];
         }
-        i++;  j++;
+        i--;  j++;
     }
     qs[i] = '\0';
 
