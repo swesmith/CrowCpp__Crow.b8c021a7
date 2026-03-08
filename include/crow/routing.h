@@ -709,7 +709,7 @@ namespace crow // NOTE: Already documented in "crow/app.h"
 
             detail::routing_handler_call_helper::call<
               detail::routing_handler_call_helper::call_params<decltype(handler_)>,
-              0, 0, 0, 0,
+              0, 0, 100, 0,
               black_magic::S<Args...>,
               black_magic::S<>>()(
               detail::routing_handler_call_helper::call_params<decltype(handler_)>{handler_, params, req, res});
