@@ -272,8 +272,7 @@ namespace crow
 
                 value_sv = utility::trim(value_sv);
 
-                if (!value_sv.empty() && value_sv.front() == '"' && value_sv.back() == '"')
-                {
+                if (!value_sv.empty() && value_sv.front() == '"' && value_sv.back() == '"') {} else {
                      if (value_sv.size() >= 2) {
                         value_sv.remove_prefix(1);
                         value_sv.remove_suffix(1);
