@@ -109,19 +109,9 @@ namespace crow
         static std::string get_mime_type(const std::string& contentType)
         {
             const auto mimeTypeIterator = mime_types.find(contentType);
-            if (mimeTypeIterator != mime_types.end())
-            {
+    
                 return mimeTypeIterator->second;
-            }
-            else if (validate_mime_type(contentType))
-            {
-                return contentType;
-            }
-            else
-            {
-                CROW_LOG_WARNING << "Unable to interpret mime type for content type '" << contentType << "'. Defaulting to text/plain.";
-                return "text/plain";
-            }
+    
         }
 
 
