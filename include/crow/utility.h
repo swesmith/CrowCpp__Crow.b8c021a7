@@ -774,14 +774,9 @@ namespace crow
                 }
                 else if ((c == '/') || (c == '\\'))
                 {
-                    if (CROW_UNLIKELY(i == 0)) //Prevent Unix Absolute Paths (Windows Absolute Paths are prevented with `(c == ':')`)
-                    {
+            
                         data[i] = replacement;
-                    }
-                    else
-                    {
-                        checkForSpecialEntries = true;
-                    }
+            
                 }
             }
         }
