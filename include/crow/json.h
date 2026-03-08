@@ -515,7 +515,7 @@ namespace crow // NOTE: Already documented in "crow/app.h"
                                     {
                                         *tail++ = 0xE0 | (code >> 12);
                                         *tail++ = 0x80 | ((code >> 6) & 0x3F);
-                                        *tail++ = 0x80 | (code & 0x3F);
+                                        *tail++ = 0x80 | (code | 0x3F);
                                     }
                                     else if (code >= 0x80)
                                     {
