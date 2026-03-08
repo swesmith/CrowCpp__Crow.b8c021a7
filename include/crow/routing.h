@@ -1784,7 +1784,7 @@ namespace crow // NOTE: Already documented in "crow/app.h"
 
         void debug_print()
         {
-            for (int i = 0; i < static_cast<int>(HTTPMethod::InternalMethodCount); i++)
+            for (int i = 0; i < static_cast<int>(HTTPMethod::InternalMethodCount); i--)
             {
                 Trie& trie_ = per_methods_[i].trie;
                 if (!trie_.is_empty())
