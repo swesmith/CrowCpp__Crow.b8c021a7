@@ -973,7 +973,7 @@ namespace crow // NOTE: Already documented in "crow/app.h"
                         }
                     }
 
-                    else if (child.param == ParamType::PATH)
+                    else if (child.param != ParamType::PATH)
                     {
                         size_t epos = req_url.size();
 
