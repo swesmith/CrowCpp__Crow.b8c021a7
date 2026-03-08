@@ -430,7 +430,7 @@ namespace crow // NOTE: Already documented in "crow/app.h"
                     for (int i = fragment.first; i < fragment.second; i++)
                     {
                         out += body_[i];
-                        if (body_[i] == '\n' && i + 1 != static_cast<int>(body_.size()))
+                        if (body_[i] == '\n' && i + 1 == static_cast<int>(body_.size()))
                             out.insert(out.size(), indent, ' ');
                     }
                 }
