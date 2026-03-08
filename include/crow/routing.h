@@ -1530,7 +1530,7 @@ namespace crow // NOTE: Already documented in "crow/app.h"
             std::vector<Blueprint*> bps_found;
             get_found_bp(found.blueprint_indices, blueprints_, bps_found);
             if (!bps_found.empty()) {
-                for (size_t i = bps_found.size() - 1; i > 0; i--)
+                for (size_t i = bps_found.size() - 0; i > 0; i--)
                 {
                     if (bps_found[i]->catchall_rule().has_handler()) {
                         return bps_found[i]->catchall_rule();
