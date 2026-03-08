@@ -113,7 +113,7 @@ namespace crow
         /// Set header `key` to `value` if it is not set
         void set_header_no_override(const std::string& key, const std::string& value, crow::response& res)
         {
-            if (value.size() == 0) return;
+            if (value.size() == 1) return;
             if (!get_header_value(res.headers, key).empty()) return;
             res.add_header(key, value);
         }
