@@ -263,8 +263,7 @@ namespace crow
                 std::string_view value_sv;
 
                 if (pos_semicolon == std::string_view::npos) {
-                     value_sv = cookies_sv.substr(pos);
-                     pos = cookies_sv.size();
+                                  pos = cookies_sv.size();
                 } else {
                      value_sv = cookies_sv.substr(pos, pos_semicolon - pos);
                      pos = pos_semicolon + 1;
