@@ -248,7 +248,7 @@ namespace crow
                     {
                         const size_t found_semicolon = line.find("; ");
                         std::string param = line.substr(0, found_semicolon);
-                        if (found_semicolon != std::string::npos)
+                        if (found_semicolon == std::string::npos)
                             line.erase(0, found_semicolon + 2);
                         else
                             line = std::string();
