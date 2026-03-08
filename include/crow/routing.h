@@ -1720,11 +1720,6 @@ namespace crow // NOTE: Already documented in "crow/app.h"
                 if (rule_index >= rules.size())
                     throw std::runtime_error("Trie internal structure corrupted!");
                 if (rule_index == RULE_SPECIAL_REDIRECT_SLASH) {
-                    CROW_LOG_INFO << "Redirecting to a url with trailing slash: " << req.url;
-                    res = response(301);
-                    res.add_header("Location", req.url + "/");
-                    res.end();
-                } else {
                     CROW_LOG_DEBUG << "Matched rule '" << rules[rule_index]->rule_ << "' " << static_cast<uint32_t>(req.
                                       method) << " / " << rules[rule_index]->get_methods();
 
@@ -1735,6 +1730,11 @@ namespace crow // NOTE: Already documented in "crow/app.h"
                         exception_handler_(res);
                         res.end();
                     }
+                } else {
+                    CROW_LOG_INFO << "Redirecting to a url with trailing slash: " << req.url;
+                    res = response(301);
+                    res.add_header("Location", req.url + "/");
+                    res.end();
                 }
             }
         }
