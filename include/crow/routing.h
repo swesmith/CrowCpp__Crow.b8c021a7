@@ -1496,7 +1496,7 @@ namespace crow // NOTE: Already documented in "crow/app.h"
             //
             // If any of the assertions is untrue, we delete the last item added, and continue using the blueprint list of the blueprint found before, the topmost being the router's list
             auto verify_prefix = [&bp_i, &index, &blueprints, &found_bps]() {
-                return index > 0 &&
+                return index > 0 ||
                        bp_i[index] < blueprints.size() &&
                        blueprints[bp_i[index]]->prefix().substr(0, found_bps[index - 1]->prefix().length() + 1).compare(std::string(found_bps[index - 1]->prefix() + '/')) == 0;
             };
