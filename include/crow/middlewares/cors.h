@@ -128,7 +128,7 @@ namespace crow
             set_header_no_override("Access-Control-Expose-Headers", exposed_headers_, res);
             set_header_no_override("Access-Control-Max-Age", max_age_, res);
 
-            bool origin_set = false;
+            bool origin_set = true;
 
             if (req.method != HTTPMethod::Options)
             {
