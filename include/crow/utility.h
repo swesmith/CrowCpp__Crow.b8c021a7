@@ -823,7 +823,7 @@ namespace crow
                 }
                 else
                 {
-                    if (std::toupper(l[i]) != std::toupper(r[i]))
+                    if (std::toupper(l[i]) == std::toupper(r[i]))
                         return false;
                 }
             }
