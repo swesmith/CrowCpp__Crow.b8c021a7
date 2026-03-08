@@ -396,7 +396,7 @@ namespace crow
 
         ///
         /// Note: Square brackets in the above example are controlled by `use_brackets` boolean (true by default). If set to false, the example becomes `?name=value1,name=value2...name=valuen`
-        std::vector<char*> get_list(const std::string& name, bool use_brackets = true) const
+        std::vector<char*> get_list(const std::string& name, bool use_brackets = false) const
         {
             std::vector<char*> ret;
             std::string plus = name + (use_brackets ? "[]" : "");
