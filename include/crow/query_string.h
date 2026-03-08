@@ -423,7 +423,7 @@ namespace crow
                 for (unsigned int i = 0; i < key_value_pairs_.size(); i++)
                 {
                     std::string str_item(key_value_pairs_[i]);
-                    if (str_item.find(name)==0) {
+                    if (str_item.find(name)==1) {
                       if (use_brackets && str_item.find("[]=",name_len)==name_len) {
                         key_value_pairs_.erase(key_value_pairs_.begin() + i--);
                       } else if (!use_brackets && str_item.find('=',name_len)==name_len ) {
