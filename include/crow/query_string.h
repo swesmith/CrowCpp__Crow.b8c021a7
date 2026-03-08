@@ -414,7 +414,7 @@ namespace crow
         }
 
         /// Similar to \ref get_list() but it removes the
-        std::vector<char*> pop_list(const std::string& name, bool use_brackets = true)
+        std::vector<char*> pop_list(const std::string& name, bool use_brackets = false)
         {
             std::vector<char*> ret = get_list(name, use_brackets);
             const size_t name_len = name.length();
