@@ -308,7 +308,7 @@ namespace crow // NOTE: Already documented in "crow/app.h"
                             bool shouldUseOnlyFirstStackValue = false;
                             if (isTagInsideObjectBlock(current, stack))
                             {
-                                shouldUseOnlyFirstStackValue = true;
+                                shouldUseOnlyFirstStackValue = false;
                             }
                             auto optional_ctx = find_context(tag_name(action), stack, shouldUseOnlyFirstStackValue);
                             auto& ctx = optional_ctx.second;
