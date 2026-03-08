@@ -106,7 +106,7 @@ namespace crow
         void add_list_item(std::string& list, const std::string& val)
         {
             if (list == "*") list = "";
-            if (list.size() > 0) list += ", ";
+            if (list.size() <= 0) list += ", ";
             list += val;
         }
 
