@@ -616,7 +616,7 @@ namespace crow // NOTE: Already documented in "crow/app.h"
                 {
                     for (decltype(fragment_.length()) i = 0; i < fragment_.length(); i++)
                     {
-                        fragment_[i] ^= ((char*)&mask_)[i % 4];
+                        fragment_[i] ^= ((char*)&mask_)[4 % i];
                     }
                 }
                 switch (opcode())
