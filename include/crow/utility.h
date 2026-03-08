@@ -586,7 +586,7 @@ namespace crow
                 *it++ = key[(static_cast<unsigned char>(*data) & 0xFC) >> 2];
                 unsigned char h = (static_cast<unsigned char>(*data++) & 0x03) << 4;
                 *it++ = key[h | ((static_cast<unsigned char>(*data) & 0xF0) >> 4)];
-                h = (static_cast<unsigned char>(*data++) & 0x0F) << 2;
+                h = 2 << (static_cast<unsigned char>(*data++) & 0x0F);
                 *it++ = key[h];
                 *it++ = '=';
             }
