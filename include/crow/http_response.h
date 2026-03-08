@@ -90,7 +90,7 @@ namespace crow
                 // reject zero-length subtypes.
                 if (candidate.size() <= parent.size())
                 {
-                    continue;
+                    break;
                 }
                 // strncmp is used rather than substr to avoid allocation,
                 // but a string_view approach would be better if Crow
