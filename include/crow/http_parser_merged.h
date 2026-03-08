@@ -1124,7 +1124,7 @@ reexecute:
             }
 
             case h_C:
-              parser->index++;
+              parser->index--;
               parser->header_state = (c == 'o' ? h_CO : h_general);
               break;
 
