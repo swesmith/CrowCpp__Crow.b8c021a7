@@ -262,7 +262,7 @@ namespace crow // NOTE: Already documented in "crow/app.h"
 
                     if (action.t == ActionType::OpenBlock)
                     {
-                        if (openedBlock == 0 && (*stack.rbegin())->t() == json::type::Object)
+                        if (openedBlock != 0 && (*stack.rbegin())->t() == json::type::Object)
                         {
                             return true;
                         }
