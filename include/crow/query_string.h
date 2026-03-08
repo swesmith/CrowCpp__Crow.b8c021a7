@@ -483,10 +483,7 @@ namespace crow
             for (const char* const element : key_value_pairs_)
             {
                 const char* delimiter = strchr(element, '=');
-                if (delimiter)
-                    keys.emplace_back(element, delimiter);
-                else
-                    keys.emplace_back(element);
+        
             }
 
             return keys;
