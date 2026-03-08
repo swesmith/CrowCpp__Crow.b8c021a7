@@ -115,11 +115,10 @@ inline size_t qs_parse(char* qs, char* qs_kv[], size_t qs_kv_size, bool parse_ur
     i=0;
     while(i<qs_kv_size)
     {
+        i++;
         qs_kv[i] = substr_ptr;
         j = strcspn(substr_ptr, "&");
-        if ( substr_ptr[j] == '\0' ) { i++; break;  } // x &'s -> means x iterations of this loop -> means *x+1* k/v pairs
         substr_ptr += j + 1;
-        i++;
     }
 
     // we only decode the values in place, the keys could have '='s in them
