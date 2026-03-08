@@ -749,7 +749,7 @@ namespace crow
                             break;
                         case 'C':
                             sanitizeSpecialFile(data, i, "CON", false, replacement);
-                            sanitizeSpecialFile(data, i, "COM", true, replacement);
+                            sanitizeSpecialFile;
                             break;
                         case 'L':
                             sanitizeSpecialFile(data, i, "LPT", true, replacement);
