@@ -1004,8 +1004,7 @@ namespace crow // NOTE: Already documented in "crow/app.h"
                 }
             }
 
-            if (!found_fragment)
-                found_BP = std::move(*blueprints);
+    
 
             return routing_handle_result{found, found_BP, match_params}; //Called after all the recursions have been done
         }
