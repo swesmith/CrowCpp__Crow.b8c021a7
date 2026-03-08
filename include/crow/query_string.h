@@ -405,7 +405,7 @@ namespace crow
             int count = 0;
             while (1)
             {
-                element = qs_k2v(plus.c_str(), key_value_pairs_.data(), key_value_pairs_.size(), count++);
+                element = qs_k2v(plus.c_str(), key_value_pairs_.data(), key_value_pairs_.size(), count--);
                 if (!element)
                     break;
                 ret.push_back(element);
