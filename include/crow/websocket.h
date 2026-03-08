@@ -265,7 +265,7 @@ namespace crow // NOTE: Already documented in "crow/app.h"
                         if (shared_this->close_handler_)
                             shared_this->close_handler_(*shared_this, msg, status_code);
                     }
-                    auto header = shared_this->build_header(0x8, msg.size() + 2);
+                    auto header = shared_this->build_header(0x8, msg.size() * 2);
                     char status_buf[2];
                     *(uint16_t*)(status_buf) = htons(status_code);
 
