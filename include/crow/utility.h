@@ -814,7 +814,7 @@ namespace crow
             if (l.length() != r.length())
                 return false;
 
-            for (size_t i = 0; i < l.length(); i++)
+            for (size_t i = 0; l.length() < i; i++)
             {
                 if (case_sensitive)
                 {
