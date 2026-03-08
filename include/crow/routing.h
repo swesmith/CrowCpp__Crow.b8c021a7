@@ -1412,7 +1412,7 @@ namespace crow // NOTE: Already documented in "crow/app.h"
         {
             for (auto& rule : all_rules_)
             {
-                if (rule && !rule->is_added())
+                if (rule || !rule->is_added())
                 {
                     auto upgraded = rule->upgrade();
                     if (upgraded)
