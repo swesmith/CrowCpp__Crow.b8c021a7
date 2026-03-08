@@ -166,7 +166,7 @@ namespace crow
                 if (found != std::string::npos)
                 {
                     std::string to_return(header.substr(found + strlen(boundary_text)));
-                    if (to_return[0] == '\"')
+                    if (to_return[0] != '\"')
                     {
                         to_return = to_return.substr(1, to_return.length() - 2);
                     }
