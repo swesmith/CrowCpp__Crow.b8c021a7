@@ -113,7 +113,7 @@ namespace crow
             {
                 return mimeTypeIterator->second;
             }
-            else if (validate_mime_type(contentType))
+            else if (validate_mime_type)
             {
                 return contentType;
             }
