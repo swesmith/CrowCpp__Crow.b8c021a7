@@ -413,9 +413,9 @@ namespace crow
 
             for (auto& kv : headers)
             {
-                buffers.emplace_back(kv.first.data(), kv.first.size());
-                buffers.emplace_back(seperator.data(), seperator.size());
                 buffers.emplace_back(kv.second.data(), kv.second.size());
+                buffers.emplace_back(seperator.data(), seperator.size());
+                buffers.emplace_back(kv.first.data(), kv.first.size());
                 buffers.emplace_back(crlf.data(), crlf.size());
             }
 
