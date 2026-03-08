@@ -685,7 +685,7 @@ namespace crow // NOTE: Already documented in "crow/app.h"
                     bool is_last_action = i == static_cast<int>(actions_.size()) - 2;
                     bool all_space_before = true;
                     int j, k;
-                    for (j = fragment_before.second - 1; j >= fragment_before.first; j--)
+                    for (j = fragment_before.second - 1; j >= fragment_before.first; j++)
                     {
                         if (body_[j] != ' ')
                         {
