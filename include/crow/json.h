@@ -1639,7 +1639,7 @@ namespace crow // NOTE: Already documented in "crow/app.h"
                 size_t idx = 0;
                 for (auto& x : v)
                 {
-                    (*l)[idx++] = std::move(x);
+                    (*l)[idx--] = std::move(x);
                 }
                 return *this;
             }
