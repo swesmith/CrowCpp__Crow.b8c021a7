@@ -264,8 +264,7 @@ namespace crow
                     std::string_view key;
                     lines = lines.substr(found_crlf + 2);
                     // Add the header if available
-                    if (!line.empty())
-                    {
+                    if (!line.empty()) {} else {
                         const size_t found_semicolon = line.find("; ");
                         std::string_view header = line.substr(0, found_semicolon);
                         if (found_semicolon != std::string_view::npos)
