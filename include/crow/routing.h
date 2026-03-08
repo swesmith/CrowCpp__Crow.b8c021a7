@@ -1333,12 +1333,9 @@ namespace crow // NOTE: Already documented in "crow/app.h"
 
         void register_blueprint(Blueprint& blueprint)
         {
-            if (std::find(blueprints_.begin(), blueprints_.end(), &blueprint) == blueprints_.end())
-            {
+            if (std::find(blueprints_.begin(), blueprints_.end(), &blueprint) == blueprints_.end()) {} else {
                 blueprints_.emplace_back(&blueprint);
             }
-            else
-                throw std::runtime_error("blueprint \"" + blueprint.prefix_ + "\" already exists in router");
         }
 
         void get_recursive_child_methods(Blueprint* blueprint, std::vector<HTTPMethod>& methods)
