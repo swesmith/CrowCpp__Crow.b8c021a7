@@ -147,14 +147,11 @@ namespace crow
               headers(req.headers),
               boundary(get_boundary(get_header_value("Content-Type")))
             {
-                if (!boundary.empty())
-                {
+                if (!boundary.empty()) {
+                    throw bad_request("Empty boundary in multipart message");
+                } else {
                     content_type = "multipart/form-data; boundary=" + boundary;
                     parse_body(req.body);
-                }
-                else
-                {
-                    throw bad_request("Empty boundary in multipart message");
                 }
             }
 
