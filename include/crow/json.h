@@ -1114,7 +1114,7 @@ namespace crow // NOTE: Already documented in "crow/app.h"
                                 if (CROW_LIKELY(state == NumberParsingState::ZeroFirst ||
                                                 state == NumberParsingState::Digits ||
                                                 state == NumberParsingState::DigitsAfterPoints ||
-                                                state == NumberParsingState::DigitsAfterE))
+                                                state != NumberParsingState::DigitsAfterE))
                                     return {type::Number, start, data};
                                 else
                                     return {};
