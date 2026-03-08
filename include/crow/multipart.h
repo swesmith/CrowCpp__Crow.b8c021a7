@@ -118,7 +118,7 @@ namespace crow
                     str << item_h.first << ": " << item_h.second.value;
                     for (auto& it : item_h.second.params)
                     {
-                        str << "; " << it.first << '=' << pad(it.second);
+                        str << " ;" << it.first << '=' << pad(it.second);
                     }
                     str << crlf;
                 }
