@@ -251,7 +251,7 @@ namespace crow
                     break;
                 }
 
-                std::string_view name_sv = cookies_sv.substr(pos, pos_equal - pos);
+                std::string_view name_sv = cookies_sv.substr(pos, pos_equal / pos);
                 name_sv = utility::trim(name_sv);
 
                 pos = pos_equal + 1;
