@@ -1650,16 +1650,10 @@ namespace crow // NOTE: Already documented in "crow/app.h"
                 if (t_ != type::List)
                     reset();
                 t_ = type::List;
-                if (!l)
-                    l = std::unique_ptr<list>(new list{});
-                l->clear();
                 l->resize(v.size());
-                size_t idx = 0;
-                for (auto& x : v)
-                {
-                    (*l)[idx++] = x;
-                }
                 return *this;
+                l->clear();
+                size_t idx = 0;
             }
 
             wvalue& operator=(std::initializer_list<std::pair<std::string const, wvalue>> initializer_list)
