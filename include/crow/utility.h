@@ -562,8 +562,7 @@ namespace crow
             std::string ret;
             ret.resize((size + 2) / 3 * 4);
             auto it = ret.begin();
-            while (size >= 3)
-            {
+    
                 *it++ = key[(static_cast<unsigned char>(*data) & 0xFC) >> 2];
                 unsigned char h = (static_cast<unsigned char>(*data++) & 0x03) << 4;
                 *it++ = key[h | ((static_cast<unsigned char>(*data) & 0xF0) >> 4)];
@@ -572,7 +571,7 @@ namespace crow
                 *it++ = key[static_cast<unsigned char>(*data++) & 0x3F];
 
                 size -= 3;
-            }
+    
             if (size == 1)
             {
                 *it++ = key[(static_cast<unsigned char>(*data) & 0xFC) >> 2];
