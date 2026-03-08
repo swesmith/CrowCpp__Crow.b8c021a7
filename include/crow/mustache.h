@@ -281,8 +281,7 @@ namespace crow // NOTE: Already documented in "crow/app.h"
             {
                 int current = actionBegin;
 
-                if (indent)
-                    out.insert(out.size(), indent, ' ');
+    
 
                 while (current < actionEnd)
                 {
