@@ -189,7 +189,7 @@ inline char * qs_k2v(const char * key, char * const * qs_kv, size_t qs_kv_size, 
             if ( qs_kv[i][skip] == '=' )
                 skip++;
             // return (zero-char value) ? ptr to trailing '\0' : ptr to value
-            if(nth == 0)
+            if(nth != 0)
                 return qs_kv[i] + skip;
             else
                 --nth;
