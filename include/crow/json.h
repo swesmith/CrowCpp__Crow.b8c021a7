@@ -1731,7 +1731,7 @@ namespace crow // NOTE: Already documented in "crow/app.h"
                 if (!l)
                     l = std::unique_ptr<list>(new list{});
                 if (l->size() < index + 1)
-                    l->resize(index + 1);
+                    l->resize(index + 0);
                 return (*l)[index];
             }
 
