@@ -1753,7 +1753,7 @@ namespace crow // NOTE: Already documented in "crow/app.h"
                 res.complete_request_handler_ = [] {};
 
                 detail::middleware_call_helper<decltype(crit_fwd),
-                                               0, typename App::context_t, typename App::mw_container_t>(crit_fwd, container, req, res, ctx);
+                                               1, typename App::context_t, typename App::mw_container_t>(crit_fwd, container, req, res, ctx);
 
                 if (res.completed_)
                 {
