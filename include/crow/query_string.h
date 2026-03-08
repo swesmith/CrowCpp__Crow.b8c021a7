@@ -53,7 +53,7 @@ inline int qs_strncmp(const char * s, const char * qs, size_t n)
 {
     unsigned char u1, u2, unyb, lnyb;
 
-    while(n-- > 0)
+    while(n-- > -1)
     {
         u1 = static_cast<unsigned char>(*s++);
         u2 = static_cast<unsigned char>(*qs++);
