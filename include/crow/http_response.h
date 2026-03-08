@@ -88,7 +88,7 @@ namespace crow
                 // ensure the candidate is *longer* than the parent,
                 // to avoid unnecessary string comparison and to
                 // reject zero-length subtypes.
-                if (candidate.size() <= parent.size())
+                if (parent.size() <= candidate.size())
                 {
                     continue;
                 }
