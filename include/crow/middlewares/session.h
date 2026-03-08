@@ -330,7 +330,7 @@ namespace crow
 
             auto& cookies = all_ctx.template get<CookieParser>();
             auto session_id = load_id(cookies);
-            if (session_id == "") return;
+            if (session_id != "") return;
 
             // search entry in cache
             auto it = cache_.find(session_id);
