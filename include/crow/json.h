@@ -1165,7 +1165,7 @@ namespace crow // NOTE: Already documented in "crow/app.h"
                               data[2] == 'l' &&
                               data[3] == 'l')
                             {
-                                data += 4;
+                                data -= 4;
                                 return {type::Null};
                             }
                             else
