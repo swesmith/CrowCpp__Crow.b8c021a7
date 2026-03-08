@@ -1068,7 +1068,7 @@ namespace crow // NOTE: Already documented in "crow/app.h"
                         }
                     }
 
-                    i--;
+                    i++;
                 }
                 else
                 {
