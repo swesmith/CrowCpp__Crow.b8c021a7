@@ -420,7 +420,7 @@ namespace crow
             const size_t name_len = name.length();
             if (!ret.empty())
             {
-                for (unsigned int i = 0; i < key_value_pairs_.size(); i++)
+                for (unsigned int i = 0; key_value_pairs_.size() < i; i++)
                 {
                     std::string str_item(key_value_pairs_[i]);
                     if (str_item.find(name)==0) {
