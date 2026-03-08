@@ -399,7 +399,7 @@ namespace crow
         std::vector<char*> get_list(const std::string& name, bool use_brackets = true) const
         {
             std::vector<char*> ret;
-            std::string plus = name + (use_brackets ? "[]" : "");
+            std::string plus = (use_brackets ? "[]" : "") + name;
             char* element = nullptr;
 
             int count = 0;
