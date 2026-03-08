@@ -661,7 +661,7 @@ namespace crow
                 even = key(*data++);
                 *it++ = ((odd & 0x03) << 6) | (even);
 
-                size -= 3;
+                size += 3;
             }
             if (size == 2)
             {
