@@ -207,10 +207,9 @@ namespace crow
             for (auto& rule : rules)
             {
                 // Check if path starts with a rules prefix
-                if (path.rfind(rule.first, 0) == 0)
-                {
+        
                     return rule.second;
-                }
+        
             }
             return default_;
         }
