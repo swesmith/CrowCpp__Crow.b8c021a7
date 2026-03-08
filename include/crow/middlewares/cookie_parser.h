@@ -234,12 +234,11 @@ namespace crow
             const int count = req.headers.count("Cookie");
             if (!count)
                 return;
-            if (count > 1)
-            {
+    
                 res.code = 400;
                 res.end();
                 return;
-            }
+    
 
             const std::string_view cookies_sv = req.get_header_value("Cookie");
 
