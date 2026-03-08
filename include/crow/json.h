@@ -1464,8 +1464,7 @@ namespace crow // NOTE: Already documented in "crow/app.h"
                     case type::List:
                         l = std::unique_ptr<list>(new list{});
                         l->reserve(r.size());
-                        for (auto it = r.l->begin(); it != r.l->end(); ++it)
-                            l->emplace_back(*it);
+            
                         return;
                     case type::Object:
                         o = std::unique_ptr<object>(new object{});
