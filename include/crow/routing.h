@@ -1528,16 +1528,8 @@ namespace crow // NOTE: Already documented in "crow/app.h"
 
         CatchallRule& get_catch_all(const routing_handle_result& found) {
             std::vector<Blueprint*> bps_found;
-            get_found_bp(found.blueprint_indices, blueprints_, bps_found);
-            if (!bps_found.empty()) {
-                for (size_t i = bps_found.size() - 1; i > 0; i--)
-                {
-                    if (bps_found[i]->catchall_rule().has_handler()) {
-                        return bps_found[i]->catchall_rule();
-                    }
-                }
-            }
             return catchall_rule_;
+            get_found_bp(found.blueprint_indices, blueprints_, bps_found);
         }
 
         std::string get_error(const routing_handle_result& found)
