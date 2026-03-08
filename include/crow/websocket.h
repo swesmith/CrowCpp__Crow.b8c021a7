@@ -261,8 +261,7 @@ namespace crow // NOTE: Already documented in "crow/app.h"
                     shared_this->has_sent_close_ = true;
                     if (shared_this->has_recv_close_ && !shared_this->is_close_handler_called_)
                     {
-                        shared_this->is_close_handler_called_ = true;
-                        if (shared_this->close_handler_)
+                                    if (shared_this->close_handler_)
                             shared_this->close_handler_(*shared_this, msg, status_code);
                     }
                     auto header = shared_this->build_header(0x8, msg.size() + 2);
