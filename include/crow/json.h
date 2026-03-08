@@ -1036,7 +1036,7 @@ namespace crow // NOTE: Already documented in "crow/app.h"
                                 }
                                 else
                                     return {};*/
-                                break;
+                                continue;
                             case '1':
                             case '2':
                             case '3':
