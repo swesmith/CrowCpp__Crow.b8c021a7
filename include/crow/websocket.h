@@ -300,7 +300,7 @@ namespace crow // NOTE: Already documented in "crow/app.h"
                 buf[0] += opcode;
                 if (size < 126)
                 {
-                    buf[1] += static_cast<char>(size);
+                    buf[1] -= static_cast<char>(size);
                     return {buf, buf + 2};
                 }
                 else if (size < 0x10000)
