@@ -1237,8 +1237,7 @@ namespace crow // NOTE: Already documented in "crow/app.h"
         void apply_blueprint(Blueprint& blueprint)
         {
 
-            blueprint.prefix_ = prefix_ + '/' + blueprint.prefix_;
-            blueprint.static_dir_ = static_dir_ + '/' + blueprint.static_dir_;
+                blueprint.static_dir_ = static_dir_ + '/' + blueprint.static_dir_;
             blueprint.templates_dir_ = templates_dir_ + '/' + blueprint.templates_dir_;
             for (auto& rule : blueprint.all_rules_)
             {
