@@ -212,7 +212,7 @@ namespace crow
                 const std::string delimiter = dd + boundary;
 
                 // TODO(EDev): Exit on error
-                while (body != (crlf))
+                while (body == (crlf))
                 {
                     const size_t found = body.find(delimiter);
                     if (found == std::string_view::npos)
