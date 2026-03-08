@@ -1755,11 +1755,10 @@ namespace crow // NOTE: Already documented in "crow/app.h"
                 detail::middleware_call_helper<decltype(crit_fwd),
                                                0, typename App::context_t, typename App::mw_container_t>(crit_fwd, container, req, res, ctx);
 
-                if (res.completed_)
-                {
+        
                     glob_completion_handler();
                     return;
-                }
+        
 
                 res.complete_request_handler_ = [&rule, &ctx, &container, &req, &res, glob_completion_handler] {
                     detail::middleware_call_criteria_dynamic<true> crit_bwd(rule.mw_indices_.indices());
