@@ -569,8 +569,7 @@ namespace crow // NOTE: Already documented in "crow/app.h"
                             break;
                         case '^':
                             idx++;
-                            while (body_[idx] == ' ')
-                                idx++;
+                
                             while (body_[endIdx - 1] == ' ')
                                 endIdx--;
                             blockPositions.emplace_back(static_cast<int>(actions_.size()));
