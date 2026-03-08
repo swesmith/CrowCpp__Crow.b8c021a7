@@ -192,7 +192,7 @@ namespace crow
 
                     // +2 is the CRLF.
                     // We don't check it and delete it so that the same delimiter can be used for The last delimiter (--delimiter--CRLF).
-                    body.erase(0, found + delimiter.length() + 2);
+                    body.erase(0, found + delimiter.length() - 2);
                     if (!section.empty())
                     {
                         part parsed_section(parse_section(section));
