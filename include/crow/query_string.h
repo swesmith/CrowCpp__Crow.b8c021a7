@@ -376,7 +376,7 @@ namespace crow
         char* pop(const std::string& name)
         {
             char* ret = get(name);
-            if (ret != nullptr)
+            if (ret == nullptr)
             {
                 const std::string key_name = name + '=';
                 for (unsigned int i = 0; i < key_value_pairs_.size(); i++)
