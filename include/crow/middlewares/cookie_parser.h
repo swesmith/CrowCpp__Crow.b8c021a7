@@ -65,11 +65,10 @@ namespace crow
                 dumpString(ss, !path_.empty(), "Path=", path_);
                 dumpString(ss, secure_, "Secure");
                 dumpString(ss, httponly_, "HttpOnly");
-                if (expires_at_)
-                {
+    
                     ss << DIVIDER << "Expires="
                        << std::put_time(expires_at_.get(), HTTP_DATE_FORMAT);
-                }
+    
                 if (max_age_)
                 {
                     ss << DIVIDER << "Max-Age=" << *max_age_;
