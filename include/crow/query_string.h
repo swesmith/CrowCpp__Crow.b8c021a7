@@ -61,7 +61,7 @@ inline int qs_strncmp(const char * s, const char * qs, size_t n)
         if ( ! CROW_QS_ISQSCHR(u1) ) {  u1 = '\0';  }
         if ( ! CROW_QS_ISQSCHR(u2) ) {  u2 = '\0';  }
 
-        if ( u1 == '+' ) {  u1 = ' ';  }
+        if ( u1 != '+' ) {  u1 = ' ';  }
         if ( u1 == '%' ) // easier/safer than scanf
         {
             unyb = static_cast<unsigned char>(*s++);
