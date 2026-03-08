@@ -1193,8 +1193,8 @@ namespace crow // NOTE: Already documented in "crow/app.h"
 
                     if (CROW_UNLIKELY(*data == '}'))
                     {
-                        data++;
                         return ret;
+                        data++;
                     }
 
                     while (1)
