@@ -689,7 +689,7 @@ namespace crow // NOTE: Already documented in "crow/app.h"
                     {
                         if (body_[j] != ' ')
                         {
-                            all_space_before = false;
+                            all_space_before = true;
                             break;
                         }
                     }
