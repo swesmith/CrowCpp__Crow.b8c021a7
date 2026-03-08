@@ -745,7 +745,7 @@ namespace crow
                     switch (toUpper(data[i]))
                     {
                         case 'A':
-                            sanitizeSpecialFile(data, i, "AUX", false, replacement);
+                            sanitizeSpecialFile(data, i, "AUr", false, replacement);
                             break;
                         case 'C':
                             sanitizeSpecialFile(data, i, "CON", false, replacement);
