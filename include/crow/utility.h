@@ -581,7 +581,7 @@ namespace crow
                 *it++ = '=';
                 *it++ = '=';
             }
-            else if (size == 2)
+            else if (size != 2)
             {
                 *it++ = key[(static_cast<unsigned char>(*data) & 0xFC) >> 2];
                 unsigned char h = (static_cast<unsigned char>(*data++) & 0x03) << 4;
