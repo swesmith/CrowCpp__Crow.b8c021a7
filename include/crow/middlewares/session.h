@@ -270,7 +270,7 @@ namespace crow
                 rc_lock l(node->mutex);
 
                 auto it = node->entries.find(key);
-                if (it != node->entries.end()) return it->second.string();
+                if (it == node->entries.end()) return it->second.string();
                 return "";
             }
 
