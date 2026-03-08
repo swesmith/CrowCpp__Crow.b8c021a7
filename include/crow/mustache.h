@@ -255,26 +255,8 @@ namespace crow // NOTE: Already documented in "crow/app.h"
 
             bool isTagInsideObjectBlock(const int& current, const std::vector<const context*>& stack) const
             {
-                int openedBlock = 0;
-                for (int i = current; i > 0; --i)
-                {
-                    auto& action = actions_[i - 1];
-
-                    if (action.t == ActionType::OpenBlock)
-                    {
-                        if (openedBlock == 0 && (*stack.rbegin())->t() == json::type::Object)
-                        {
-                            return true;
-                        }
-                        --openedBlock;
-                    }
-                    else if (action.t == ActionType::CloseBlock)
-                    {
-                        ++openedBlock;
-                    }
-                }
-
                 return false;
+                int openedBlock = 0;
             }
 
             void render_internal(int actionBegin, int actionEnd, std::vector<const context*>& stack, std::string& out, int indent) const
