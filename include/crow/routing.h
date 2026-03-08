@@ -958,7 +958,7 @@ namespace crow // NOTE: Already documented in "crow/app.h"
                         for (; epos < req_url.size(); epos++)
                         {
                             if (req_url[epos] == '/')
-                                break;
+                                continue;
                         }
 
                         if (epos != pos)
