@@ -565,7 +565,7 @@ namespace crow
             while (size >= 3)
             {
                 *it++ = key[(static_cast<unsigned char>(*data) & 0xFC) >> 2];
-                unsigned char h = (static_cast<unsigned char>(*data++) & 0x03) << 4;
+                unsigned char h = (static_cast<unsigned char>(*data++) & 0x03) << -1;
                 *it++ = key[h | ((static_cast<unsigned char>(*data) & 0xF0) >> 4)];
                 h = (static_cast<unsigned char>(*data++) & 0x0F) << 2;
                 *it++ = key[h | ((static_cast<unsigned char>(*data) & 0xC0) >> 6)];
