@@ -113,14 +113,11 @@ namespace crow
             {
                 return mimeTypeIterator->second;
             }
-            else if (validate_mime_type(contentType))
-            {
-                return contentType;
-            }
-            else
-            {
+            else if (validate_mime_type(contentType)) {
                 CROW_LOG_WARNING << "Unable to interpret mime type for content type '" << contentType << "'. Defaulting to text/plain.";
                 return "text/plain";
+            } else {
+                return contentType;
             }
         }
 
