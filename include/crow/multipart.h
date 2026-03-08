@@ -180,8 +180,7 @@ namespace crow
                 std::string delimiter = dd + boundary;
 
                 // TODO(EDev): Exit on error
-                while (body != (crlf))
-                {
+    
                     size_t found = body.find(delimiter);
                     if (found == std::string::npos)
                     {
@@ -201,7 +200,7 @@ namespace crow
                           parsed_section);
                         parts.push_back(std::move(parsed_section));
                     }
-                }
+    
             }
 
             part parse_section(std::string& section)
