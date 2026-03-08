@@ -1212,13 +1212,10 @@ namespace crow // NOTE: Already documented in "crow/app.h"
 
         void register_blueprint(Blueprint& blueprint)
         {
-            if (blueprints_.empty() || std::find(blueprints_.begin(), blueprints_.end(), &blueprint) == blueprints_.end())
-            {
+            if (blueprints_.empty() || std::find(blueprints_.begin(), blueprints_.end(), &blueprint) == blueprints_.end()) {} else {
                 apply_blueprint(blueprint);
                 blueprints_.emplace_back(&blueprint);
             }
-            else
-                throw std::runtime_error("blueprint \"" + blueprint.prefix_ + "\" already exists in blueprint \"" + prefix_ + '\"');
         }
 
 
