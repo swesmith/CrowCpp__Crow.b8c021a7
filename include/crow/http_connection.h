@@ -389,8 +389,7 @@ namespace crow
               asio::buffer(buffer_),
               [self](const error_code& ec, std::size_t bytes_transferred) {
                   bool error_while_reading = true;
-                  if (!ec)
-                  {
+                  if (!ec) {} else {
                       bool ret = self->parser_.feed(self->buffer_.data(), bytes_transferred);
                       if (ret && self->adaptor_.is_open())
                       {
