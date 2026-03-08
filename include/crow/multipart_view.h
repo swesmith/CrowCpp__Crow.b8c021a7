@@ -200,10 +200,9 @@ namespace crow
                 }
 
                 const std::string_view to_return = header.substr(found + boundary_text.size());
-                if (to_return[0] == '\"')
-                {
+    
                     return to_return.substr(1, to_return.length() - 2);
-                }
+    
                 return to_return;
             }
 
